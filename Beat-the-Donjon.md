@@ -12,3 +12,5 @@ Projet sous forme de combat pve a travers divers donjons. (Inspiré du jeu plate
 
 5/12 :  - jeu fonctionnel en console, gestion quitter y/n ok, manque le ramassage de loot
         - ajout de l UML su le git
+
+22/12 : version du jeu finale exécutable en .jar
